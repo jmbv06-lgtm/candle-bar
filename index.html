@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candle Bar Velas & Talleres | @candlebar.ec</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-cream: #FDF6F0;
+      --turquoise-pastel: #8ADAD3;
+      --lime-green: #8AC926;
+      --purple-brand: #8E44AD;
+      --text-ink: #3B2823;
+      --text-muted: #755E56;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(138, 218, 211, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(138, 201, 38, 0.13) 0%, transparent 40%),
+        radial-gradient(circle at 50% 92%, rgba(142, 68, 173, 0.13) 0%, transparent 45%),
+        linear-gradient(180deg, #FFFDFB 0%, #F9EFE6 100%);
+      color: var(--text-ink);
+      min-height: 100dvh;
+    }
+
+    .btn-link {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+
+    .btn-link:active {
+      transform: scale(0.985);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center justify-between px-4 py-7">
+
+  <main class="w-full max-w-[360px] flex flex-col items-center text-center my-auto">
+
+    <!-- Avatar Circular con logocandlebar.jpeg sin color ni borde en el filo -->
+    <div class="w-32 h-32 rounded-full overflow-hidden bg-white shadow-sm flex items-center justify-center mb-3.5">
+      <img
+        src="logocandlebar.jpeg"
+        alt="Candle Bar Velas & Talleres"
+        class="w-full h-full object-contain object-center scale-[1.85]"
+      />
+    </div>
+
+    <!-- Subtítulo y Descripción -->
+    <span class="inline-block text-[10.5px] uppercase tracking-[0.2em] font-semibold text-[#6F3B87] bg-[#8E44AD]/14 px-3 py-0.5 rounded-full mb-2.5">
+      Velas & Talleres
+    </span>
+    <p class="text-[13px] leading-relaxed text-[#755E56] max-w-[305px] mb-6">
+      Eventos y talleres de velas · Waxmelts + Velas decorativas 100% soya · Presencial o en el lugar de tu elección.
+    </p>
+
+    <!-- Botones de Acción -->
+    <div class="w-full flex flex-col gap-2.5">
+
+      <!-- 1. Guardar Contacto en Turquesa Pastel Suave -->
+      <button
+        onclick="descargarVCard()"
+        class="btn-link w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#9BE6DF] to-[#7CD4CD] hover:opacity-95 border border-[#6CC5BE]/60 text-[#1F4A47] shadow-xs flex items-center justify-between cursor-pointer"
+      >
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#1F4A47]/12 text-[#1F4A47] flex items-center justify-center text-sm">
+            <i class="fa-solid fa-address-book"></i>
+          </span>
+          <div class="text-left">
+            <span class="block text-[13.5px] font-semibold leading-tight">Guardar Contacto</span>
+            <span class="block text-[11px] text-[#2D635F]">Agendar en tu teléfono</span>
+          </div>
+        </div>
+        <i class="fa-solid fa-download text-xs text-[#2D635F]"></i>
+      </button>
+
+      <!-- 2. WhatsApp en Verde Limón -->
+      <a
+        href="https://wa.me/593997736354?text=Hola%20Candle%20Bar%2C%20quisiera%20informaci%C3%B3n%20sobre%20sus%20velas%20y%20talleres."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-link w-full py-3 px-4 rounded-xl bg-[#F6FCEB] hover:bg-[#EDF8D7] border border-[#CFE89C] shadow-xs flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-[#8AC926] text-[#233807] flex items-center justify-center text-base">
+            <i class="fa-brands fa-whatsapp"></i>
+          </span>
+          <div class="text-left">
+            <span class="block text-[13.5px] font-semibold text-[#2E470B] leading-tight">WhatsApp</span>
+            <span class="block text-[11px] text-[#557523]">Reserva tu taller o haz tu pedido</span>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] text-[#557523]/75"></i>
+      </a>
+
+      <!-- 3. Instagram en Morado -->
+      <a
+        href="https://www.instagram.com/candlebar.ec/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-link w-full py-3 px-4 rounded-xl bg-[#F9F2FC] hover:bg-[#F2E5FA] border border-[#DEC7EC] shadow-xs flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#7D3C98] to-[#A569BD] text-white flex items-center justify-center text-base">
+            <i class="fa-brands fa-instagram"></i>
+          </span>
+          <div class="text-left">
+            <span class="block text-[13.5px] font-semibold text-[#4A235A] leading-tight">Instagram</span>
+            <span class="block text-[11px] text-[#76448A]">@candlebar.ec</span>
+          </div>
+        </div>
+        <i class="fa-solid fa-chevron-right text-[11px] text-[#8E44AD]/75"></i>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Footer con logotapme.png en tamaño w-36 -->
+  <footer class="mt-8 pt-2 flex flex-col items-center">
+    <button
+      onclick="descargarVCardTapMe()"
+      title="TAPME tarjetas digitales NFC"
+      class="hover:scale-105 transition-transform cursor-pointer"
+    >
+      <img
+        src="logotapme.png"
+        alt="Tap Me"
+        class="w-36 h-auto object-contain"
+      />
+    </button>
+  </footer>
+
+  <script>
+    function descargarVCard() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Candle Bar;Velas & Talleres;;;",
+        "FN:Candle Bar Velas & Talleres",
+        "ORG:Candle Bar Velas & Talleres",
+        "TITLE:Eventos y talleres de velas · Waxmelts & Velas 100% soya",
+        "TEL;TYPE=CELL,VOICE:+593997736354",
+        "URL;TYPE=Instagram:https://www.instagram.com/candlebar.ec/",
+        "ADR;TYPE=WORK:;;Cumbayá / Quito;;;Ecuador",
+        "NOTE:Eventos y talleres de velas. Waxmelts + Velas decorativas 100% soya.",
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Candle_Bar_Velas_y_Talleres.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function descargarVCardTapMe() {
+      const vcardTapMe = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Barreiro;Juliana;;;",
+        "FN:Juliana Barreiro TAPME tarjetas nfc",
+        "ORG:TAPME",
+        "TITLE:TAPME tarjetas digitales NFC",
+        "TEL;TYPE=CELL,VOICE:+593988725270",
+        "URL:https://www.instagram.com/tapme.ec/",
+        "NOTE:Tarjeta digital inteligente: acerca tu tarjeta al teléfono para compartir tus redes y contacto al instante, sin necesidad de aplicaciones.",
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcardTapMe], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "TapMe_Juliana_Barreiro.vcf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
